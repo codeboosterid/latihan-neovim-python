@@ -49,8 +49,8 @@ Kunci jawaban ada di branch `solusi`.
 2. Unduh repositori ini dan masuk ke foldernya.
 
    ```powershell
-   git clone https://github.com/PEMILIK/NAMA-REPO.git
-   cd NAMA-REPO
+   git clone https://github.com/codeboosterid/latihan-neovim-python.git
+   cd latihan-neovim-python
    ```
 
 3. Buat virtual environment, aktifkan, lalu pasang paket beserta pytest dan debugpy.
@@ -82,8 +82,8 @@ Kunci jawaban ada di branch `solusi`.
 ## Persiapan di Linux dan macOS
 
 ```bash
-git clone https://github.com/PEMILIK/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/codeboosterid/latihan-neovim-python.git
+cd latihan-neovim-python
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ".[dev]"
