@@ -1,5 +1,7 @@
 # Latihan Neovim dengan Python: Tugasku
 
+> **Branch `solusi`.** Branch ini berisi kunci jawaban: BUG-1 sampai BUG-4 sudah diperbaiki, sehingga `pytest` menghasilkan 25 passed. Kembali ke latihan dengan `git switch main`.
+
 Proyek latihan pendamping e-book **Panduan Lengkap Shortcut Neovim untuk Programmer** (edisi 2027) karya Faizal Harwin, S.Kom.
 
 Isinya satu proyek CRUD kecil bernama **Tugasku**, yaitu catatan tugas lewat terminal. Kodenya sudah lengkap. Anda tinggal membukanya di Neovim dan mengerjakan latihan shortcut dari Bab 1 sampai Bab 10: navigasi, edit, text object, cari-ganti, window dan buffer, LSP, debug, dan test. Di sepanjang latihan, Anda juga memperbaiki 4 bug kecil yang masing-masing cukup diubah satu baris.

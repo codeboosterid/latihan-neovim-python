@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-import sys
-import os
 import argparse
+import os
+import sys
 from pathlib import Path
 
 from tugasku.model import PRIORITAS

@@ -50,8 +50,7 @@ def parse_prioritas(teks: str) -> str:
 
     Contoh: "Tinggi", " tinggi " dan "TINGGI" semuanya menjadi "tinggi".
     """
-    # BUG-1 (Bab 3): spasi dan huruf besar belum ditangani.
-    nilai = teks
+    nilai = teks.strip().lower()
     if nilai not in PRIORITAS:
         pilihan = ", ".join(PRIORITAS)
         raise ValueError(f"Prioritas '{teks}' tidak dikenal. Pilih: {pilihan}.")

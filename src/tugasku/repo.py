@@ -8,7 +8,6 @@ D = Delete  -> hapus()
 
 from __future__ import annotations
 
-import os
 import sqlite3
 from pathlib import Path
 
@@ -87,9 +86,8 @@ class RepositoriTugas:
         if selesai is None:
             baris = self.koneksi.execute("SELECT * FROM tugas").fetchall()
         else:
-            # BUG-2 (Bab 4): parameter filter terbalik.
             baris = self.koneksi.execute(
-                "SELECT * FROM tugas WHERE selesai = ?", (int(not selesai),)
+                "SELECT * FROM tugas WHERE selesai = ?", (int(selesai),)
             ).fetchall()
         daftar = [Tugas.dari_baris(b) for b in baris]
         return sorted(daftar, key=lambda t: (-BOBOT_PRIORITAS[t.prioritas], t.id))
@@ -152,7 +150,7 @@ class RepositoriTugas:
         jumlah_selesai = self.koneksi.execute(
             "SELECT COUNT(*) FROM tugas WHERE selesai = 1"
         ).fetchone()[0]
-        # BUG-3 (Bab 9): database kosong membuat program berhenti dengan error.
+        if total == 0:
+            return 0, 0, 0.0
         persen = jumlah_selesai / total * 100
-        # BUG-4 (Bab 8): server bahasa akan menandai baris di bawah ini.
-        return total, jumlah_selesai, round(persn, 1)
+        return total, jumlah_selesai, round(persen, 1)
