@@ -1,0 +1,6 @@
+Belajar mode Visual
+Belajar register
+Belajar macro
+Belajar surround
+Belajar quickfix
+Belajar buffer

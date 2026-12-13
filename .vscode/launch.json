@@ -1,0 +1,36 @@
+// Konfigurasi debug untuk nvim-dap (dibaca otomatis oleh extra dap.core LazyVim)
+// dan juga untuk VS Code. Pilih salah satu saat menekan <leader>dc.
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Tugasku: daftar",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tugasku",
+      "args": ["daftar"],
+      "cwd": "${workspaceFolder}",
+      "env": { "TUGASKU_DB": "${workspaceFolder}/tugasku.db" },
+      "justMyCode": true
+    },
+    {
+      "name": "Tugasku: statistik",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tugasku",
+      "args": ["statistik"],
+      "cwd": "${workspaceFolder}",
+      "env": { "TUGASKU_DB": "${workspaceFolder}/kosong.db" },
+      "justMyCode": true
+    },
+    {
+      "name": "Pytest: berkas ini",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}", "-q"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false
+    }
+  ]
+}
