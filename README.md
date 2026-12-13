@@ -29,7 +29,7 @@ Kunci jawaban ada di branch `solusi`.
 
 ## Yang dibutuhkan
 
-- Neovim 0.11.2 atau lebih baru, dengan LazyVim terpasang (lihat bagian Persiapan A di buku).
+- Neovim 0.12 atau lebih baru (disarankan versi terbaru), dengan LazyVim terpasang (lihat bagian Persiapan A di buku).
 - Python 3.10 atau lebih baru.
 - Git.
 - Di LazyVim, aktifkan extra berikut lewat `:LazyExtras` (arahkan kursor ke nama extra, tekan `x`, lalu buka ulang Neovim):
