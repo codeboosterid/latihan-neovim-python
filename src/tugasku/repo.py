@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS tugas (
 """
 
 CONTOH = [
-    ("Pasang Neovim 0.11", "tinggi", 1, None),
+    ("Pasang Neovim 0.12", "tinggi", 1, None),
     ("Pasang LazyVim starter", "tinggi", 1, None),
     ("Hafalkan gerakan w b e", "sedang", 0, "2027-01-10"),
     ('Latihan text object ciw dan ci"', "sedang", 0, "2027-01-17"),
