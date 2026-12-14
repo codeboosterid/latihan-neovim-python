@@ -89,10 +89,10 @@ def test_hapus_id_tidak_ada(repo):
 
 
 def test_statistik(repo_isi):
-    # Bab 8: gagal sampai BUG-4 diperbaiki.
+    # Bab 9: gagal sampai BUG-4 diperbaiki.
     assert repo_isi.statistik() == (3, 1, 33.3)
 
 
 def test_statistik_database_kosong(repo):
-    # Bab 9: gagal sampai BUG-3 diperbaiki.
+    # Bab 10: gagal sampai BUG-3 diperbaiki.
     assert repo.statistik() == (0, 0, 0.0)

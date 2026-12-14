@@ -152,7 +152,7 @@ class RepositoriTugas:
         jumlah_selesai = self.koneksi.execute(
             "SELECT COUNT(*) FROM tugas WHERE selesai = 1"
         ).fetchone()[0]
-        # BUG-3 (Bab 9): database kosong membuat program berhenti dengan error.
+        # BUG-3 (Bab 10): database kosong membuat program berhenti dengan error.
         persen = jumlah_selesai / total * 100
-        # BUG-4 (Bab 8): server bahasa akan menandai baris di bawah ini.
+        # BUG-4 (Bab 9): server bahasa akan menandai baris di bawah ini.
         return total, jumlah_selesai, round(persn, 1)
