@@ -4,7 +4,7 @@
 
 Proyek latihan pendamping e-book **Panduan Lengkap Shortcut Neovim untuk Programmer** (edisi 2027) karya Faizal Harwin, S.Kom.
 
-Isinya satu proyek CRUD kecil bernama **Tugasku**, yaitu catatan tugas lewat terminal. Kodenya sudah lengkap. Anda tinggal membukanya di Neovim dan mengerjakan latihan shortcut dari Bab 1 sampai Bab 10: navigasi, edit, text object, cari-ganti, window dan buffer, LSP, debug, dan test. Di sepanjang latihan, Anda juga memperbaiki 4 bug kecil yang masing-masing cukup diubah satu baris.
+Isinya satu proyek CRUD kecil bernama **Tugasku**, yaitu catatan tugas lewat terminal. Kodenya sudah lengkap. Anda tinggal membukanya di Neovim dan mengerjakan latihan shortcut dari Bab 1 sampai Bab 13: navigasi, edit, text object, cari-ganti, window dan buffer, LSP, debug, dan test. Di sepanjang latihan, Anda juga memperbaiki 4 bug kecil yang masing-masing cukup diubah satu baris.
 
 > **Disclaimer.** Ini panduan dan proyek latihan independen. Proyek ini tidak berafiliasi dengan, dan tidak didukung oleh, proyek Neovim maupun LazyVim. Nama Neovim dan LazyVim dipakai hanya untuk menyebut perangkat lunak yang dibahas.
 
@@ -211,54 +211,58 @@ Hasil `pytest` setelah Bab 4: **2 failed, 23 passed**.
 | P6.6 | Tutup semua buffer kecuali yang sedang dibuka. | `<leader>bo` |
 | P6.7 | Buat tab baru untuk membaca `README.md`, lalu tutup tab itu. | `<leader><tab><tab>`, `<leader><tab>d` |
 
-### Bab 7. Shortcut LazyVim
+### Bab 7. Ruang kerja: proyek, explorer, dan tampilan
+
+Latihannya ada di buku (11 langkah) dan memakai proyek ini.
+
+### Bab 8. Shortcut LazyVim
 
 | No | Tugas | Shortcut |
 | --- | --- | --- |
-| P7.1 | Cari berkas `model.py` tanpa explorer. | `<leader><space>` |
-| P7.2 | Buka explorer, lihat isi folder `tests/`, lalu tutup explorer. | `<leader>e` |
-| P7.3 | Ubah satu kata di `cli.py`, lalu lompat ke hunk perubahan dan lihat pratinjaunya. | `]h`, `<leader>ghp` |
-| P7.4 | Kembalikan hunk itu ke versi Git. | `<leader>ghr` |
-| P7.5 | Buka terminal melayang, jalankan `python -m tugasku daftar`, lalu tutup dengan shortcut yang sama. | `<c-/>` |
-| P7.6 | Buka lazygit, lalu commit perbaikan Bab 3 dan Bab 4 (perlu lazygit terpasang). | `<leader>gg` |
+| P8.1 | Cari berkas `model.py` tanpa explorer. | `<leader><space>` |
+| P8.2 | Buka explorer, lihat isi folder `tests/`, lalu tutup explorer. | `<leader>e` |
+| P8.3 | Ubah satu kata di `cli.py`, lalu lompat ke hunk perubahan dan lihat pratinjaunya. | `]h`, `<leader>ghp` |
+| P8.4 | Kembalikan hunk itu ke versi Git. | `<leader>ghr` |
+| P8.5 | Buka terminal melayang, jalankan `python -m tugasku daftar`, lalu tutup dengan shortcut yang sama. | `<c-/>` |
+| P8.6 | Buka lazygit, lalu commit perbaikan Bab 3 dan Bab 4 (perlu lazygit terpasang). | `<leader>gg` |
 
-### Bab 8. LSP dan coding sehari-hari (perbaiki BUG-4)
+### Bab 9. LSP dan coding sehari-hari (perbaiki BUG-4)
 
 Buka `src/tugasku/repo.py`.
 
 | No | Tugas | Shortcut |
 | --- | --- | --- |
-| P8.1 | Periksa server bahasa yang aktif. | `<leader>cl` |
-| P8.2 | Lompat ke error berikutnya, lalu tampilkan pesannya. Server bahasa menandai nama variabel yang salah ketik di fungsi `statistik`. Perbaiki namanya, lalu hapus komentar BUG-4. | `]e`, `<leader>cd`, `ciw` |
-| P8.3 | Hapus `import os` yang tidak terpakai di `repo.py` memakai code action. | `<leader>ca` |
-| P8.4 | Buka `cli.py`, lalu rapikan urutan baris `import` di bagian atas. | `<leader>co` |
-| P8.5 | Di `cli.py`, pergi ke definisi `repo.tambah`, lalu kembali. | `gd`, `<C-o>` |
-| P8.6 | Tampilkan semua tempat `parse_prioritas` dipakai. | `gr` |
-| P8.7 | Baca dokumentasi `Tugas.ringkas` tanpa membuka berkasnya. | `K` |
-| P8.8 | Ganti nama parameter `kata_kunci` di fungsi `cari` menjadi `kunci`. | `<leader>cr` |
-| P8.9 | Buka daftar diagnostik seluruh proyek. Untuk folder `src`, daftarnya harus kosong. | `<leader>xx` |
+| P9.1 | Periksa server bahasa yang aktif. | `<leader>cl` |
+| P9.2 | Lompat ke error berikutnya, lalu tampilkan pesannya. Server bahasa menandai nama variabel yang salah ketik di fungsi `statistik`. Perbaiki namanya, lalu hapus komentar BUG-4. | `]e`, `<leader>cd`, `ciw` |
+| P9.3 | Hapus `import os` yang tidak terpakai di `repo.py` memakai code action. | `<leader>ca` |
+| P9.4 | Buka `cli.py`, lalu rapikan urutan baris `import` di bagian atas. | `<leader>co` |
+| P9.5 | Di `cli.py`, pergi ke definisi `repo.tambah`, lalu kembali. | `gd`, `<C-o>` |
+| P9.6 | Tampilkan semua tempat `parse_prioritas` dipakai. | `gr` |
+| P9.7 | Baca dokumentasi `Tugas.ringkas` tanpa membuka berkasnya. | `K` |
+| P9.8 | Ganti nama parameter `kata_kunci` di fungsi `cari` menjadi `kunci`. | `<leader>cr` |
+| P9.9 | Buka daftar diagnostik seluruh proyek. Untuk folder `src`, daftarnya harus kosong. | `<leader>xx` |
 
-Hasil `pytest` setelah Bab 8: **1 failed, 24 passed**.
+Hasil `pytest` setelah Bab 9: **1 failed, 24 passed**.
 
-### Bab 9. Debugging dan testing (perbaiki BUG-3)
+### Bab 10. Debugging dan testing (perbaiki BUG-3)
 
 Tes yang masih gagal adalah `test_statistik_database_kosong`. Statistik pada database kosong membuat program berhenti dengan error.
 
 | No | Tugas | Shortcut |
 | --- | --- | --- |
-| P9.1 | Jalankan semua berkas tes, lalu buka panel ringkasan. | `<leader>tT`, `<leader>ts` |
-| P9.2 | Buka `tests/test_repo.py`, taruh kursor di `test_statistik_database_kosong`, jalankan tes terdekat, lalu baca output-nya. | `<leader>tr`, `<leader>to` |
-| P9.3 | Di `repo.py`, pasang breakpoint pada baris `persen = jumlah_selesai / total * 100`. | `<leader>db` |
-| P9.4 | Ubah breakpoint itu agar hanya berhenti bila `total == 0`. | `<leader>dB` |
-| P9.5 | Kembali ke tes tadi, lalu debug tes terdekat sampai berhenti di breakpoint. | `<leader>td` |
-| P9.6 | Saat berhenti, pilih teks `total` dengan `v` lalu periksa nilainya. Lewati satu baris, lalu hentikan sesi. | `<leader>de`, `<leader>dO`, `<leader>dt` |
-| P9.7 | Perbaiki BUG-3: tepat di atas baris `persen = ...`, tambahkan `if total == 0:` dan `return 0, 0, 0.0`. Lalu ulangi tes terakhir. | `O`, `<leader>tl` |
-| P9.8 | Jalankan program lewat debugger memakai konfigurasi `Tugasku: statistik` dari `.vscode/launch.json`. | `<leader>dc` |
-| P9.9 | Aktifkan mode watch, lalu simpan `repo.py` dan lihat tes berjalan sendiri. | `<leader>tw` |
+| P10.1 | Jalankan semua berkas tes, lalu buka panel ringkasan. | `<leader>tT`, `<leader>ts` |
+| P10.2 | Buka `tests/test_repo.py`, taruh kursor di `test_statistik_database_kosong`, jalankan tes terdekat, lalu baca output-nya. | `<leader>tr`, `<leader>to` |
+| P10.3 | Di `repo.py`, pasang breakpoint pada baris `persen = jumlah_selesai / total * 100`. | `<leader>db` |
+| P10.4 | Ubah breakpoint itu agar hanya berhenti bila `total == 0`. | `<leader>dB` |
+| P10.5 | Kembali ke tes tadi, lalu debug tes terdekat sampai berhenti di breakpoint. | `<leader>td` |
+| P10.6 | Saat berhenti, pilih teks `total` dengan `v` lalu periksa nilainya. Lewati satu baris, lalu hentikan sesi. | `<leader>de`, `<leader>dO`, `<leader>dt` |
+| P10.7 | Perbaiki BUG-3: tepat di atas baris `persen = ...`, tambahkan `if total == 0:` dan `return 0, 0, 0.0`. Lalu ulangi tes terakhir. | `O`, `<leader>tl` |
+| P10.8 | Jalankan program lewat debugger memakai konfigurasi `Tugasku: statistik` dari `.vscode/launch.json`. | `<leader>dc` |
+| P10.9 | Aktifkan mode watch, lalu simpan `repo.py` dan lihat tes berjalan sendiri. | `<leader>tw` |
 
-Hasil `pytest` setelah Bab 9: **25 passed**. Kerjakan juga latihan 9.1 sampai 9.8 di buku memakai `latihan/test_bagi.py`.
+Hasil `pytest` setelah Bab 10: **25 passed**. Kerjakan juga latihan 10.1 sampai 10.8 di buku memakai `latihan/test_bagi.py`.
 
-### Bab 10. Putaran penuh
+### Bab 13. Putaran penuh
 
 Ulangi satu alur kerja lengkap tanpa mouse, di atas kode yang sudah Anda perbaiki.
 
@@ -268,7 +272,7 @@ Ulangi satu alur kerja lengkap tanpa mouse, di atas kode yang sudah Anda perbaik
 4. Kembali dengan `<C-o>`, format dengan `<leader>cf`, dan pastikan `<leader>xx` bersih.
 5. Commit lewat `<leader>gg`.
 
-Ukur waktunya. Ulangi setiap akhir minggu selama rencana 30 hari di Bab 10 buku, lalu bandingkan.
+Ukur waktunya. Ulangi setiap akhir minggu selama rencana 30 hari di Bab 13 buku, lalu bandingkan.
 
 ## Kunci jawaban
 
